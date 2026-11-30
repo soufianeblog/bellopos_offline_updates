@@ -1,17 +1,17 @@
 {
-  "latest_version": "3.8.10",
-  "latest_version_name": "3.8.10+120",
-  "latest_version_date": "2026-11-25",
+  "latest_version": "3.8.11",
+  "latest_version_name": "3.8.11+121",
+  "latest_version_date": "2026-11-30",
   "latest_release_notes": "• Corrections de bugs et améliorations des performances.",
   "platforms": {
     "windows": {
-      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-windows-v3.8.10%2B120-installer-2026-11-25_10-06-33.exe",
-      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-windows-v3.8.10%2B120-installer-2026-11-25_10-06-33.exe",
-      "size_bytes": 75073349,
-      "sha256": "8113f687730fc46fb3f9d2b9772cdefb504cc067ce9d7ef7e9c684f982b4fe51",
-      "version": "3.8.10",
-      "version_name": "3.8.10+120",
-      "date": "2026-11-25"
+      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-windows-v3.8.11%2B121-installer-2026-11-30_00-53-16.exe",
+      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-windows-v3.8.11%2B121-installer-2026-11-30_00-53-16.exe",
+      "size_bytes": 75244429,
+      "sha256": "8c28e4125cf7b31989d9d6cf99cdd3b4e191d401e13c0856947c81e0e2597eb3",
+      "version": "3.8.11",
+      "version_name": "3.8.11+121",
+      "date": "2026-11-30"
     },
     "macos": {
       "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.8.10%2B120.zip",
