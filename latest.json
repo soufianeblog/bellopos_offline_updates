@@ -14,15 +14,15 @@
       "date": "2026-12-02"
     },
     "macos": {
-      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.8.14%2B124.zip",
-      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.8.14%2B124.zip",
-      "dmg": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.8.14%2B124.dmg",
-      "size_bytes": 89183094,
-      "dmg_size_bytes": 88939815,
-      "sha256": "68f92c0397b2f62644f35173f0991459579ed08c5ddd2791c7aec259b88d437d",
-      "version": "3.8.14",
-      "version_name": "3.8.14+124",
-      "date": "2026-12-02"
+      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.9.0%2B125.zip",
+      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.9.0%2B125.zip",
+      "dmg": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.9.0%2B125.dmg",
+      "size_bytes": 90470539,
+      "dmg_size_bytes": 90240955,
+      "sha256": "68deb54b1143c27d8d9070646297a9f2063dad11a370d7b0c87e2350e71df8ea",
+      "version": "3.9.0",
+      "version_name": "3.9.0+125",
+      "date": "2026-12-06"
     },
     "android": {
       "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.8.14%2B124-arm64-v8a.apk",
