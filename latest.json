@@ -14,14 +14,14 @@
       "date": "2026-12-07"
     },
     "macos": {
-      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.9.1%2B126.zip",
-      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.9.1%2B126.zip",
-      "dmg": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.9.1%2B126.dmg",
-      "size_bytes": 89894316,
-      "dmg_size_bytes": 89662876,
-      "sha256": "6b9b29d2b95050dfad8a40bad8533cf9447dd77aa7d6ce899d23ec4441521cf2",
-      "version": "3.9.1",
-      "version_name": "3.9.1+126",
+      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.9.2%2B127.zip",
+      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.9.2%2B127.zip",
+      "dmg": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-macos-v3.9.2%2B127.dmg",
+      "size_bytes": 89738225,
+      "dmg_size_bytes": 89505354,
+      "sha256": "04227f30995723f5877f0c5f91e8ca10817e0824f5d4172509910af5e7517b29",
+      "version": "3.9.2",
+      "version_name": "3.9.2+127",
       "date": "2026-12-07"
     },
     "android": {
