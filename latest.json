@@ -25,34 +25,34 @@
       "date": "2026-12-17"
     },
     "android": {
-      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.9%2B134-arm64-v8a.apk",
-      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.9%2B134-arm64-v8a.apk",
+      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.10%2B135-arm64-v8a.apk",
+      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.10%2B135-arm64-v8a.apk",
       "size_bytes": 87419245,
-      "sha256": "d9bee8221f27510b394c5b45918e3b8656fdd82b8fefa971231edacc8c6fa3a2",
+      "sha256": "09f121429da554e0e7a43ec42e8671e3d3f57f55295e81ace6784a01eb0d1ec0",
       "abi": "arm64-v8a",
-      "version": "3.9.9",
-      "version_name": "3.9.9+134",
-      "date": "2026-12-16"
+      "version": "3.9.10",
+      "version_name": "3.9.10+135",
+      "date": "2026-12-17"
     },
     "android_armv7": {
-      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.9%2B134-armeabi-v7a.apk",
-      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.9%2B134-armeabi-v7a.apk",
-      "size_bytes": 89067843,
-      "sha256": "89a2ee24ea319b7417a94b4c16558ac30bbb902fe77ffcd9ba008885b2d2bc20",
+      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.10%2B135-armeabi-v7a.apk",
+      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.10%2B135-armeabi-v7a.apk",
+      "size_bytes": 89067839,
+      "sha256": "55312d7690a93a7fd8883aa902bb2c525c6938ad4354e152de85670f52a3be92",
       "abi": "armeabi-v7a",
-      "version": "3.9.9",
-      "version_name": "3.9.9+134",
-      "date": "2026-12-16"
+      "version": "3.9.10",
+      "version_name": "3.9.10+135",
+      "date": "2026-12-17"
     },
     "android_x64": {
-      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.9%2B134-x86_64.apk",
-      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.9%2B134-x86_64.apk",
+      "file": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.10%2B135-x86_64.apk",
+      "url": "https://github.com/soufianeblog/bellopos_offline_updates/raw/refs/heads/main/BelloPOS-android-v3.9.10%2B135-x86_64.apk",
       "size_bytes": 92757808,
-      "sha256": "703456a52293441f0b803b95e34dd62154fed1efb063c0cb93edddc6a739fb28",
+      "sha256": "3d405f4238c840c9db6d381641e88e8b02c7b95d9998aaf2a78f0da53498fca4",
       "abi": "x86_64",
-      "version": "3.9.9",
-      "version_name": "3.9.9+134",
-      "date": "2026-12-16"
+      "version": "3.9.10",
+      "version_name": "3.9.10+135",
+      "date": "2026-12-17"
     }
   }
 }
